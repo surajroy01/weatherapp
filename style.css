@@ -80,3 +80,36 @@ body{
     margin-left: 10px;
     display: none;
 }
+@media(max-width: 430px) {
+    .card {
+        width: 98%;
+        padding: 30px 25px;
+    }
+
+    .search {
+        width: 100%;
+
+    }
+
+    .search input {
+        height: 60px;
+        width: 90%;
+        border-radius: 40px;
+        border: 0;
+        padding: 20px;
+        font-size: 18px;
+    }
+}
+@media(max-width:350px){
+    .search input{
+        width: 75%;
+    }
+    .data{
+         display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+}
+
